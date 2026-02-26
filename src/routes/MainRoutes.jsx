@@ -1,0 +1,54 @@
+import { lazy } from 'react';
+
+// project-imports
+import Loadable from 'components/Loadable';
+import DashboardLayout from 'layout/Dashboard';
+
+// render - Dashboard
+const DashboardDefault = Loadable(lazy(() => import('pages/dashboard/default')));
+const ManageInventoryTag = Loadable(lazy(() => import('pages/inventory/manageInventoryTag')));
+const InventoryInformation = Loadable(lazy(() => import('pages/inventory/inventoryInformation')));
+const InventoryReconfirm = Loadable(lazy(() => import('pages/inventory/inventoryReconfirm')));
+
+// render - utils components
+const Color = Loadable(lazy(() => import('pages/component-overview/color')));
+const Typography = Loadable(lazy(() => import('pages/component-overview/typography')));
+const Shadow = Loadable(lazy(() => import('pages/component-overview/shadows')));
+
+// render - sample page
+const SamplePage = Loadable(lazy(() => import('pages/extra-pages/sample-page')));
+
+// ==============================|| MAIN ROUTES ||============================== //
+
+const MainRoutes = {
+  path: '/inventory', // base path
+  element: <DashboardLayout />,
+  children: [
+    {
+      path: '', // Relative path for the main dashboard view
+      element: <DashboardDefault />
+    },
+    {
+      path: 'manageInventoryTag', // Relative path, no need for "/dashboard"
+      element: <ManageInventoryTag />
+    },
+    {
+      path: 'inventoryInformation',
+      element: <InventoryInformation />
+    },
+    {
+      path: 'inventoryReconfirm',
+      element: <InventoryReconfirm />
+    },
+    {
+      path: 'shadows',
+      element: <Shadow />
+    },
+    {
+      path: 'sample-page',
+      element: <SamplePage />
+    }
+  ]
+};
+
+export default MainRoutes;

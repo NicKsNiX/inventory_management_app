@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "checkJs": false,
+    "baseUrl": "src",
+    "paths": {
+      "components/*": ["components/*"],
+      "layout/*": ["layout/*"],
+      "pages/*": ["pages/*"],
+      "routes": ["routes/index.jsx"],
+      "config": ["config.js"]
+    }
+  },
+  "include": [
+    "vite.config.*",
+    "eslint.config.*",
+    "scripts/**/*",
+    "src"
+  ]
+}

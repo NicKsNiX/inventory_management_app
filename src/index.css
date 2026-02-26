@@ -1,0 +1,27 @@
+/* fonts */
+@import 'assets/fonts/inter/inter.css';
+
+/* scroll bar */
+@import 'simplebar-react/dist/simplebar.min.css';
+
+/* google-fonts */
+
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+
+/* tap highlight */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ensure inputs on iOS don't trigger zoom */
+input, textarea, select, button {
+  font-size: 16px;
+}
+
+/* MUI OutlinedInput content */
+.MuiOutlinedInput-input {
+  font-size: 16px;
+}
